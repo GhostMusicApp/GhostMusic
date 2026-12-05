@@ -1,3 +1,5 @@
+![GhostMusic](banner.jpg)
+
 # GhostMusic para Android
 
 Musica gratis y sin anuncios, hecha en El Salvador.
