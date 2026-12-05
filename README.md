@@ -4,11 +4,11 @@
 
 Musica gratis y sin anuncios, hecha en El Salvador.
 
-**Ultima version: 1.6.38**
+**Ultima version: 1.6.64**
 
 ## Descargar
 
-[**Descargar GhostMusic para Android (APK, 73.4 MB)**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-arm64.apk)
+[**Descargar GhostMusic para Android (APK, 74.3 MB)**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-arm64.apk)
 
 O entra a [Releases](https://github.com/GhostMusicApp/GhostMusic/releases) para ver todas las versiones.
 
