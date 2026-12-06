@@ -4,7 +4,7 @@
 
 Musica gratis y sin anuncios, hecha en El Salvador.
 
-**Ultima version: 1.6.64**
+**Ultima version: 1.6.66**
 
 ## Descargar
 
