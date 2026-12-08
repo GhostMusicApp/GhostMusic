@@ -1,25 +1,32 @@
 ![GhostMusic](banner.jpg)
 
-# GhostMusic para Android
+# GhostMusic
 
 Musica gratis y sin anuncios, hecha en El Salvador.
 
-**Ultima version: 1.6.66**
+**Ultima version: 1.6.67**
 
 ## Descargar
 
-[**Descargar GhostMusic para Android (APK, 74.3 MB)**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-arm64.apk)
+| Equipo | Descarga |
+|---|---|
+| Android | [**GhostMusic-arm64.apk**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-arm64.apk) |
+| PC (Windows 10/11) | [**GhostMusic-Setup.exe**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-Setup.exe) |
+| Linux (un archivo) | [**GhostMusic-x86_64.AppImage**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-x86_64.AppImage) |
+| Linux (instalador) | [**GhostMusic-linux-x64.tar.gz**](https://github.com/GhostMusicApp/GhostMusic/releases/latest/download/GhostMusic-linux-x64.tar.gz) |
 
 O entra a [Releases](https://github.com/GhostMusicApp/GhostMusic/releases) para ver todas las versiones.
 
 ## Como instalar
 
-1. Descarga el archivo **GhostMusic-arm64.apk** desde el link de arriba.
-2. Abrelo en tu celular. Si Android te pregunta, permite **instalar apps de origen desconocido** para tu navegador o administrador de archivos.
-3. Listo: abre GhostMusic y disfruta tu musica.
+**Android:** abre el APK en tu celular. Si Android te pregunta, permite **instalar apps de origen desconocido**.
 
-> Funciona en celulares Android de 64 bits (casi todos los de los ultimos anos).
-> Si ya tienes GhostMusic instalado, instala encima y no pierdes tu biblioteca.
+**PC:** abre GhostMusic-Setup.exe y sigue los pasos.
+
+**Linux:** al AppImage dale permiso de ejecucion y abrelo (necesita mpv). O descomprime el .tar.gz y corre `./install.sh`.
+
+> Cuando sale una version nueva, GhostMusic te avisa al abrirla y se actualiza sola (Android, PC y Linux).
+> Si ya la tienes instalada, instala encima y no pierdes tu biblioteca.
 
 ## Apoya GhostMusic
 
